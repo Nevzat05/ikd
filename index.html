@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IKD — Imsakije Ramazan 2026</title>
+  <link rel="stylesheet" href="style.css"/>
+  <div class="made-with">Made with <span class="heart">♥</span> Nevzat Elezi</div>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+
+  <div class="container">
+
+    <!-- HEADER IKD -->
+    <div class="header">
+      <div class="ikd-logo">
+        <img src="logo_IKD-1.png" alt="IKD Logo" class="ikd-logo-img"/>
+      </div>
+      <div class="ikd-info">
+        <span>📍 Industriestrasse 3, 8307 Effretikon</span>
+        <span>📞 052 343 16 39</span>
+        <a href="https://www.ikd-verein.ch" target="_blank" class="ikd-link">🌐 www.ikd-verein.ch</a>
+      </div>
+      <div class="moon-wrap">
+        <span class="moon-icon">☽</span>
+      </div>
+      <h1>Imsakije 2026</h1>
+      <p class="subtitle">Ramazan 1447 H &nbsp;|&nbsp; 19 Shkurt — 19 Mars 2026</p>
+      <p class="subtitle2">🇨🇭 Cirih — Zürich</p>
+    </div>
+
+    <!-- SOT BOX -->
+    <div class="today-box">
+      <div class="today-top">
+        <span class="today-badge">SOT</span>
+        <span class="today-date" id="today-date"></span>
+        <span class="today-city">Cirih 🇨🇭</span>
+      </div>
+
+      <div class="today-times">
+        <div class="today-time-item">
+          <span class="tt-icon">🌙</span>
+          <span class="tt-label">Imsaku / Syfyri</span>
+          <span class="tt-val syfyr-col" id="today-syfyr">--:--</span>
+        </div>
+        <div class="today-sep"></div>
+        <div class="today-time-item">
+          <span class="tt-icon">🌅</span>
+          <span class="tt-label">Akshami / Iftari</span>
+          <span class="tt-val iftar-col" id="today-iftar">--:--</span>
+        </div>
+      </div>
+
+      <div class="countdown-area">
+        <div class="cd-label" id="cd-label">—</div>
+        <div class="cd-clock" id="cd-clock">--:--:--</div>
+        <div class="cd-sub" id="cd-sub"></div>
+      </div>
+    </div>
+
+    <!-- DUAJA SECTION -->
+    <div class="duaja-section">
+      <div class="duaja-card duaja-left">
+        <div class="duaja-title">🌙 Duaja e Syfyrit</div>
+        <div class="duaja-latin">"Nevejtu en esume gaden lil-lahi-teala"</div>
+        <div class="duaja-divider"></div>
+        <div class="duaja-shqip">🇦🇱 Vendosa të agjëroj këtë ditë të Ramazanit për hire të Allahut.</div>
+      </div>
+      <div class="duaja-card duaja-right">
+        <div class="duaja-title">🌅 Duaja e Iftarit</div>
+        <div class="duaja-latin">"Allahumme inni leke sumtu, ve bike amentu, ve alejke tevekkeltu, ve ala rizkike eftartu."</div>
+        <div class="duaja-divider"></div>
+        <div class="duaja-shqip">🇦🇱 O Allah, për Ty kam agjëruar, Ty të kam besuar, tek Ti jam mbështetur dhe me furnizimin Tënd e çela agjërimin.</div>
+      </div>
+    </div>
+
+    <!-- KALENDARI -->
+    <div class="calendar-box">
+      <h2 class="cal-title">🗓️ Të 29 Ditët e Ramazanit 2026 — Cirih</h2>
+      <div class="cal-head">
+        <span>Nr</span>
+        <span>Data</span>
+        <span class="syfyr-head">🌙 Imsak</span>
+        <span class="iftar-head">🌅 Aksham</span>
+        <span class="col-rem">Koha mbetur</span>
+      </div>
+      <div id="cal-list"></div>
+
+      <!-- BAJRAMI -->
+      <div class="bajram-box">
+        <div class="bajram-top">
+          <span class="bajram-icon">🎉</span>
+          <div>
+            <div class="bajram-title">Bajrami — 20 Mars (e Premte)</div>
+            <div class="bajram-sub">Namazi i Bajramit falet <strong>45 minuta pas lindjes së diellit</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SADAKATUL FITRI -->
+    <div class="sadaka-box">
+      <div class="sadaka-icon">🤲</div>
+      <div class="sadaka-text">
+        <div class="sadaka-title">Sadakatul-Fitri</div>
+        <div class="sadaka-desc">Sadakatul-Fitri është obligim për çdo musliman dhe vlera për një person është <strong>20 CHF</strong></div>
+      </div>
+    </div>
+
+    
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
